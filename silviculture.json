@@ -1,0 +1,5678 @@
+[
+  {
+    "id": 1,
+    "question": "In a forest, before the commencement of regeneration felling, the naturally established seedlings, samplings and poles of over-wood is known as",
+    "options": [
+      "Advance growth",
+      "Advance reproduction",
+      "Advance regeneration",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 2,
+    "question": "Plantation in an area from which vegetation has long been absent should technically be called as",
+    "options": [
+      "Rehabilitation",
+      "Reforestation",
+      "Afforestation",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 3,
+    "question": "The term ‘Aestivation” does not coincide with the one of the meanings of the followings",
+    "options": [
+      "Processing of passing a period of hot dry season",
+      "Estivation",
+      "Arrangement of pats of a flower within a bud",
+      "None of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 4,
+    "question": "A biochemical and physical change in fruit after harvesting that is necessary for germination is",
+    "options": [
+      "Adiposition",
+      "After ripening",
+      "Fertilization",
+      "Pollination"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 5,
+    "question": "A condition of age class distribution, by which the stands provide almost an equal amount of forest products annually in perpetuity, be",
+    "options": [
+      "Absolute age class distribution",
+      "Relative age class distribution",
+      "Normal class distribution",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 6,
+    "question": "An age class with one year as the interval is",
+    "options": [
+      "Age group",
+      "Unity age class",
+      "Age gradation",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 7,
+    "question": "Plant pollinated by wind is",
+    "options": [
+      "Anemophilous",
+      "Aerophilous",
+      "Windophilous",
+      "Zoophilous"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 8,
+    "question": "A place for cultivating and displaying tree is",
+    "options": [
+      "Silviculture",
+      "Sanctuary",
+      "Arboriculture",
+      "Arboreum"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 9,
+    "question": "The art of cultivating trees with main objective of shade and landscape effects",
+    "options": [
+      "Silviculture",
+      "Horticulture",
+      "Arboriculture",
+      "Sceniculture"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is the process of renewal of a forest",
+    "options": [
+      "Artificial reproduction",
+      "Artificial regeneration",
+      "Plant propagation",
+      "Natural secession"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 11,
+    "question": "The process of restocking blanks in plantations with fresh plantings is",
+    "options": [
+      "Enrichment planting",
+      "Beating up",
+      "Gap plantation",
+      "None of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 12,
+    "question": "The length of tree trunk that is normally fit for utilization as timber is",
+    "options": [
+      "Merchantable length of bole",
+      "Commercial timber bole",
+      "Commercial bole",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 13,
+    "question": "The part of tree trunk from bottom to eight inched (20 cm) diameter over-bark is",
+    "options": [
+      "Standard bole",
+      "Standard timber bole",
+      "Commercial bole",
+      "Commercial timber bole"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 14,
+    "question": "Which of the following animal is a browser",
+    "options": [
+      "Camel",
+      "Goat",
+      "Sheep",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 15,
+    "question": "Fallen or cut branches of twigs of trees are called",
+    "options": [
+      "branchlet",
+      "brushwood",
+      "cutwood",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 16,
+    "question": "Controlled burning does not include the control of",
+    "options": [
+      "Fire area",
+      "intensity",
+      "First ignition of fire",
+      "None of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 17,
+    "question": "‘Late burning’ as silviculture prescription in deciduous forest is commenced at the time",
+    "options": [
+      "After leaf fall",
+      "Before the leaf are dry",
+      "Independent of leaf fall",
+      "None of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 18,
+    "question": "A woody outgrowth on the bole or branch of a tree is",
+    "options": [
+      "Burl",
+      "burr",
+      "both of the above",
+      "None of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 19,
+    "question": "Brush is a general term, used to denote",
+    "options": [
+      "forest",
+      "shrub",
+      "unattended indigenous forest",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 20,
+    "question": "Buttress is an outgrowth from the base of a tree, found most commonly in the following forest types",
+    "options": [
+      "Tropical deciduous forest",
+      "Tropical rain forest",
+      "Temperate deciduous forest",
+      "Alpine forest"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 21,
+    "question": "Callus is",
+    "options": [
+      "Aquatic type of plant",
+      "Wound healing tissue in plant",
+      "Dividing layer of bark and heartwood",
+      "defect in plant"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 22,
+    "question": "The cambium lies in between the following",
+    "options": [
+      "Heartwood and sapwood",
+      "Wood and the outer bark",
+      "Wood and inner bark",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 23,
+    "question": "A localized lesion in tree bark in tree bark or cambium is",
+    "options": [
+      "Callus",
+      "Cancer",
+      "Canker",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 24,
+    "question": "A vertical classification of free canopy differentiates the",
+    "options": [
+      "Canopy",
+      "Canopy class",
+      "Canopy density",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 25,
+    "question": "Which one of the following is raised below or between the main crop",
+    "options": [
+      "Catch crop",
+      "Cover crop",
+      "Gap plantation",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 26,
+    "question": "Which of the following is raised in advance of the main crop",
+    "options": [
+      "Catch crop",
+      "Cover crop",
+      "Nurse crop",
+      "None of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 27,
+    "question": "Which of the following is raised for the early stage caring of the main crop",
+    "options": [
+      "Catch crop",
+      "Cover crop",
+      "Nurse crop",
+      "None of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 28,
+    "question": "Yellowing of plant foliage primarily by the disease is",
+    "options": [
+      "Dechlorization",
+      "chlorosis",
+      "Etiolation",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 29,
+    "question": "Ecologically, the available water for plant is",
+    "options": [
+      "Chresard",
+      "Hollard",
+      "Echard",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 30,
+    "question": "A small plant community of less importance but holding distinct character",
+    "options": [
+      "Ecotype",
+      "Cline",
+      "Clan",
+      "Genotype"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 31,
+    "question": "Which of the silviculture operation is done primarily in sapling stage of the forest crop",
+    "options": [
+      "Weeding",
+      "Cleaning",
+      "Thinning",
+      "None of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 32,
+    "question": "‘Release cutting’ is a term used in silviculture synonymously with",
+    "options": [
+      "Thinning",
+      "Weeding",
+      "Climber cutting",
+      "Cleaning"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 33,
+    "question": "‘Climax’ in forest succession, in general, used to mean",
+    "options": [
+      "Climatic climax",
+      "Edaphic climax",
+      "Climax type",
+      "Climax units"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 34,
+    "question": "The order of complexity of climax and succession is described by Clements under the term",
+    "options": [
+      "Climax indicator",
+      "Climax rank",
+      "Climax types",
+      "Climax units"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 35,
+    "question": "Clements uses the term ‘disclimax’ for",
+    "options": [
+      "Climatic climax",
+      "Edaphic climax",
+      "Biotic climax",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 36,
+    "question": "A pattern of genetic variation in space is",
+    "options": [
+      "Genotype",
+      "Ecotype",
+      "Clan",
+      "Cline"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 37,
+    "question": "Group of individuals form common parent by asexual reproduction is",
+    "options": [
+      "Offspring",
+      "Clone",
+      "Cline",
+      "Clan"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 38,
+    "question": "An isolated group of trees is",
+    "options": [
+      "Culm",
+      "Clump",
+      "Stock",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 39,
+    "question": "The combined sharing of dominance by two or more species is",
+    "options": [
+      "Codominance",
+      "Predominance",
+      "Subdominance",
+      "Mixed dominance"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 40,
+    "question": "A dominant tree below general top level and is approximately about 5/6 of the average height of predominant trees is",
+    "options": [
+      "Dominated trees",
+      "Dominant trees",
+      "Codominant trees",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 41,
+    "question": "Those trees that determine the general top level of the canopies are",
+    "options": [
+      "Dominant",
+      "Predominant",
+      "Codominant",
+      "Prodominant"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 42,
+    "question": "Trees though, anyway not forming top canopy but neither overtopped by neither overtopped by neighbor trees are",
+    "options": [
+      "Dominated",
+      "Suppressed",
+      "Dominant",
+      "None of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 43,
+    "question": "Trees with ¾ height of the tallest trees in stand is said to be",
+    "options": [
+      "Dominant",
+      "Codominant",
+      "Dominated",
+      "Suppressed"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 44,
+    "question": "Diseased tree may be",
+    "options": [
+      "dominant",
+      "dominated and suppressed",
+      "both of the above",
+      "None of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 45,
+    "question": "Which type of trees fall in the following classes",
+    "options": [
+      "dominated",
+      "suppressed",
+      "moribund",
+      "diseased"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 46,
+    "question": "In a forest of coppice origin, the over mature tree from seed",
+    "options": [
+      "vagrant",
+      "veterans",
+      "wolf trees",
+      "over matures"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 47,
+    "question": "The right term of one of two of more species that invades new territory in the process of succession is",
+    "options": [
+      "invader",
+      "colonist",
+      "pioneer",
+      "all of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 48,
+    "question": "A new group of two or more species invading a new territory is",
+    "options": [
+      "Family",
+      "Community",
+      "Colony",
+      "pioneer"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 49,
+    "question": "The volume under bark of the part of the tree trunk form bottom to 8 inches diameter",
+    "options": [
+      "Commercial timver",
+      "Standard timber",
+      "Merchantable timber",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 50,
+    "question": "Which fo the following is an aggregration of living organism",
+    "options": [
+      "family",
+      "community",
+      "colony",
+      "pioneer"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 51,
+    "question": "The term ‘composition’ of a forest pertains to",
+    "options": [
+      "Species diversity",
+      "Age diversity",
+      "Individual diversity",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 52,
+    "question": "In the forest protection, the use of natural enemies of forest pests by professional mangers is a",
+    "options": [
+      "Biotic control",
+      "Biological control",
+      "Ecological control",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 53,
+    "question": "‘Conservation’ as a silvicultural system does not include the change of the following",
+    "options": [
+      "Age",
+      "Species",
+      "Silviculture system",
+      "None of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 54,
+    "question": "‘Crown cover’ means the",
+    "options": [
+      "Spread of crown both vertically and horizontally projected length",
+      "Spread of crown horizontally projected length",
+      "Spread of crown vertically projected crown",
+      "None of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 55,
+    "question": "The stand left after the thinning operation is",
+    "options": [
+      "Main crop",
+      "Major crop",
+      "Residual crop",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 56,
+    "question": "For a forest stand to be called as pure, what is the extend of one(principal) species that must be present there (in %)",
+    "options": [
+      "75%",
+      "80%",
+      "65%",
+      "85%"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 57,
+    "question": "‘Thicket’ is a term exchangeable with the following",
+    "options": [
+      "seedling",
+      "sapling",
+      "pole",
+      "None of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 58,
+    "question": "The part of a forest crop, which is removed, is thinning in",
+    "options": [
+      "Intermittent crop",
+      "Moderate crop",
+      "Subsidiary crop",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 59,
+    "question": "The tree classes as if dominant, dominated, suppressed etc is the categories of the following",
+    "options": [
+      "Crown class",
+      "Crown density class",
+      "Tree quality class",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 60,
+    "question": "An inferior plant rejected from the plant nursery is",
+    "options": [
+      "culm",
+      "cull",
+      "callus",
+      "rejects"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 61,
+    "question": "Which one of the following is not true about the shifting cultivation",
+    "options": [
+      "It is a cyclical cultivation",
+      "It is common in tropics",
+      "Natural forest is cut, instead planted is raised",
+      "None of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 62,
+    "question": "Which one of the following silvicultural operations has a wider scope",
+    "options": [
+      "Tending operation",
+      "Site preparation",
+      "Cultural operation",
+      "Pruning"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 63,
+    "question": "Which one of the following silvicultural operations does not primarily aim at welfare of existing regeneration",
+    "options": [
+      "Tending operation",
+      "Site preparation",
+      "Cultural operation",
+      "Pruning"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 64,
+    "question": "The objective of cultural operation does not include",
+    "options": [
+      "Remuneration of forest products",
+      "Welfare for existing regeneration",
+      "Climber cutting",
+      "Thinning as tending"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 65,
+    "question": "One of the following operations is not inclusive in cultural operation",
+    "options": [
+      "weeding",
+      "cleaning",
+      "cleaning",
+      "control burning"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 66,
+    "question": "One of the following operations is not inclusive in cultural operation",
+    "options": [
+      "weeding",
+      "cleaning",
+      "pruning",
+      "control burning"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 67,
+    "question": "‘Truncheon’",
+    "options": [
+      "root shoot cutting",
+      "pruning",
+      "pruning",
+      "all of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 68,
+    "question": "One of the main symptoms of ‘Damping Off’ disease in forest nursery",
+    "options": [
+      "Cutting of root collar",
+      "Decays of root and shoot",
+      "defoliation",
+      "all of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 69,
+    "question": "Plant shedding their leaves naturally is",
+    "options": [
+      "Diecious",
+      "Decays of root and shoot",
+      "Serotinous",
+      "None of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 70,
+    "question": "The science, which deals with the identification and systematic classification of trees, is",
+    "options": [
+      "Dendrology",
+      "Arboriculture",
+      "Taxonomy",
+      "Systematic botany"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 71,
+    "question": "Dendrometer is an instrument, which usually restricted to",
+    "options": [
+      "Height measuring",
+      "Diameter measurement",
+      "Tree classification",
+      "Volume measuring"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 72,
+    "question": "The relative completeness of canopy is",
+    "options": [
+      "Canopy density",
+      "Canopy richness",
+      "Canopy cover",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 73,
+    "question": "Crop density is expressed in the term of",
+    "options": [
+      "No. of trees",
+      "Basal area",
+      "volume",
+      "all of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 74,
+    "question": "The term ‘complete’ or ‘incomplete’ is not used for the following",
+    "options": [
+      "Crop density",
+      "Stand density",
+      "Canopy density",
+      "Density of stocking"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 75,
+    "question": "The term ‘dense’ or ‘open’ is used for the following",
+    "options": [
+      "Canopy density",
+      "Croop density",
+      "Stand density",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 76,
+    "question": "The ration of diameter of a stem at a given height to DBH is",
+    "options": [
+      "Diameter factor",
+      "Diameter ration",
+      "Form quotient",
+      "Diameter quotient"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 77,
+    "question": "Flowering plants having male of female flowers on separate individuals are",
+    "options": [
+      "dioecious",
+      "monoecious",
+      "deciduous",
+      "unisexual"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 78,
+    "question": "Even after, the external factors for germination is good enough, the delayed germination is due to",
+    "options": [
+      "aestivation",
+      "seed dormancy",
+      "hibernation",
+      "all"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 79,
+    "question": "Branches on the trunk of tree originating in clusters from dormant or adventitious bud are",
+    "options": [
+      "Epichromic branches",
+      "Clusturous branches",
+      "Adventitious branch",
+      "All"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 80,
+    "question": "A plant characteristic of desert or steppe is",
+    "options": [
+      "chasmophyte",
+      "xerophytes",
+      "eremophyte",
+      "all"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 81,
+    "question": "A plant originally cultivated but now found in wild is",
+    "options": [
+      "vagrant",
+      "exotic",
+      "indigenous",
+      "escape"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 82,
+    "question": "Felling of trees above a certain size and of certain species, without the full regard to silvicultural requirements is",
+    "options": [
+      "Selective felling",
+      "Selection felling",
+      "Purposive felling",
+      "All"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 83,
+    "question": "Subsidiary felling, more specifically, is a",
+    "options": [
+      "Tending operation",
+      "Cultural operation",
+      "Silvicultural operation",
+      "Improvement felling"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 84,
+    "question": "A free or species of inferior value retained in thinning in absence of more valuable stem is",
+    "options": [
+      "whip",
+      "filler",
+      "checker",
+      "retainer"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 85,
+    "question": "which one of the following types of forest fire by its nature has lowest flame at the time of burning",
+    "options": [
+      "creeping fire",
+      "ground fire",
+      "surface fire",
+      "None"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 86,
+    "question": "Which one of the following factors is not inclusive of the term ‘fire danger’",
+    "options": [
+      "Intensity of fire",
+      "Risk of fire",
+      "Hazard of fire",
+      "Inflammability of material"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 87,
+    "question": "The concept of normal forest does not normality in term of",
+    "options": [
+      "age",
+      "species",
+      "growing stock",
+      "increment"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 88,
+    "question": "Forest grows at near proximity to a watercourse, lake etc is",
+    "options": [
+      "Sclerophyllous forest",
+      "Riverain forest",
+      "Hydrophytic forest",
+      "Riparian forest"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 89,
+    "question": "The term ‘Uniform Forest’ means",
+    "options": [
+      "Uniformity in age",
+      "Uniformity in species",
+      "Uniformity in canopy",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 90,
+    "question": "Primeval forest is",
+    "options": [
+      "Natural forest without human interference",
+      "type of littoral forest on seashore",
+      "Forest of tundra ecoclimatic zone",
+      "None of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 91,
+    "question": "The theory and practices of all that constitutes the creation, conservation and scientific management of forests and utilization of their resources is",
+    "options": [
+      "Forestry",
+      "Forest management",
+      "silviculture",
+      "Silvics"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 92,
+    "question": "The all operations to creation of a new forest crop to its establishments is",
+    "options": [
+      "Silvicultural operation",
+      "Plantation management",
+      "Establishment",
+      "Formation"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 93,
+    "question": "Frost produced by cold area brought from else-where than the prevailing area is",
+    "options": [
+      "radiation",
+      "pool frost",
+      "ground frost",
+      "advective frost"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 94,
+    "question": "An area with frequent frost is a",
+    "options": [
+      "Frost pocket",
+      "Frost spot",
+      "Frost hole",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 95,
+    "question": "The percentage, by number of seeds in a given sample that germinate in nursery irrespective of their later survival is",
+    "options": [
+      "Germinative capacity",
+      "Germinative energy",
+      "Field germination",
+      "Germination percent"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 96,
+    "question": "Grazing capacity is expressed as",
+    "options": [
+      "Production potential per unit area",
+      "Equivalent cow units per unit area",
+      "Grass production in kg/ha",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 97,
+    "question": "The amount of grazing that an area can support is",
+    "options": [
+      "Grazing capacity",
+      "Grazing intensity",
+      "Grazing incidence",
+      "all of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 98,
+    "question": "The occurrence of individuals in a mixed crop should be batter called as",
+    "options": [
+      "sporadic",
+      "gregarious",
+      "filler",
+      "none of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 99,
+    "question": "A disease process in hardwood trees, characterized by gum exudation is",
+    "options": [
+      "Canker",
+      "Callus",
+      "Etiolation",
+      "Gummosis"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 100,
+    "question": "A plant growing on saline soil is",
+    "options": [
+      "Halophyte",
+      "Chemophyte",
+      "Geophyte",
+      "Salophyte"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 101,
+    "question": "The natural process whereby plants become adapted to drought, cold, heat is",
+    "options": [
+      "Acclimatization",
+      "Hardening off",
+      "Adaptation",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 102,
+    "question": "The inner dead layer of wood is",
+    "options": [
+      "Heartwood",
+      "Duramen",
+      "True wood",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 103,
+    "question": "Lorey’s formula is used to determine",
+    "options": [
+      "Crop height",
+      "Top height",
+      "Mean height",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 104,
+    "question": "The response of plant growth to light is",
+    "options": [
+      "Heliotropism",
+      "Geotropism",
+      "Spectrotropism",
+      "Tropism"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 105,
+    "question": "Passing the cold season in inactive state by the plant is",
+    "options": [
+      "Aestivation",
+      "Dormancy",
+      "Adaptation",
+      "Hibernation"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 106,
+    "question": "A plant species which is the second host of a parasite but not essentially needed for the completion of life cycle of the parasite, is",
+    "options": [
+      "Alternative host",
+      "Alternate host",
+      "Second host",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 107,
+    "question": "Succession beginning in pond may be called as",
+    "options": [
+      "Hydric succession",
+      "Hydrach succession",
+      "Hydrophytic succession",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 108,
+    "question": "Plant inhabiting in moist sites area",
+    "options": [
+      "Hydrosere",
+      "Hydrophilous",
+      "Hydrophyte",
+      "Hydrophilous"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 109,
+    "question": "An organism parasitic upon another parasite",
+    "options": [
+      "Meta parasite",
+      "Super parasite",
+      "Hyper parasite",
+      "Pseudo parasite"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 110,
+    "question": "Instrument mostly used for height measurement are",
+    "options": [
+      "Caliper",
+      "Hypsometer",
+      "Barometer",
+      "Altimeter"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 111,
+    "question": "The increase in girth, diameter, basal area, height, or crops during a given period is",
+    "options": [
+      "Increment",
+      "Growth",
+      "Accretion",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 112,
+    "question": "The occurrence of any pest of unusual abundance over a limited area is",
+    "options": [
+      "epidemic",
+      "endemic",
+      "infestation",
+      "eruption"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 113,
+    "question": "The science dealing with the periodic event in plant life such as the time of leaf shedding, is",
+    "options": [
+      "Phenology",
+      "Ontogeny",
+      "Phylogeny",
+      "Systematic botany"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 114,
+    "question": "Setting of young trees among existing forest growth, planted or natural is",
+    "options": [
+      "Inter-planting",
+      "Under-planting",
+      "Improvement planting",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 115,
+    "question": "The movement of plant from one area to another area and its establishment there is called as",
+    "options": [
+      "Migration",
+      "Invasion",
+      "Ecesis",
+      "Competition"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 116,
+    "question": "A tropical climber is known as",
+    "options": [
+      "Liana",
+      "Runner",
+      "Invader",
+      "Climber"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 117,
+    "question": "Plant originating on rock surface, is",
+    "options": [
+      "Mesosere",
+      "Psammosere",
+      "Lithosere",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 118,
+    "question": "‘Littoral’ pertains to habitat type of following",
+    "options": [
+      "Along water course",
+      "Moist sites",
+      "Temperate region",
+      "Seashore"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 119,
+    "question": "Young seedling plant in a coppice crop is",
+    "options": [
+      "Veteran",
+      "Whip",
+      "Maiden",
+      "Leader"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 120,
+    "question": "Fruit of trees, which is value for feeding livestock and is called ‘mast’ is usually of the family",
+    "options": [
+      "Dipterocarpaceae",
+      "Leguminosae",
+      "Rosaceae",
+      "Fagaceae"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 121,
+    "question": "Which of the following formula is not commonly used for calculating solid volume or solid content of round timber",
+    "options": [
+      "Smalian’s",
+      "Hoppus’",
+      "Huber’s",
+      "Newton’s"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 122,
+    "question": "A method of forest management based on intensive inventories of growing stock and increment applied to mainly irregular forest, is",
+    "options": [
+      "Check method",
+      "Method-du-controle",
+      "Boilley’s method",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 123,
+    "question": "Micro-climate is",
+    "options": [
+      "The climate of small area",
+      "The climate of small duration",
+      "The climate of small frequency",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 124,
+    "question": "A humus type, decomposed but unmixed with mineral soil is",
+    "options": [
+      "Mull",
+      "Mor",
+      "Leaf mould",
+      "None of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 125,
+    "question": "The wrapping up of seedling by little earth round its root for planting later is",
+    "options": [
+      "Moss",
+      "Entire plant",
+      "Dona",
+      "None of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 126,
+    "question": "The healing of over or closing of plant wound is",
+    "options": [
+      "Callus",
+      "Occlusion",
+      "Canker",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 127,
+    "question": "Development history of an individual organism over its whole life cycle is",
+    "options": [
+      "Phylogeny",
+      "Phenology",
+      "Ontogeny",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 128,
+    "question": "Parasite that are incapable of existing independently of a living host is a type of",
+    "options": [
+      "Hyperparasite",
+      "Facultative parasite",
+      "Obligate parasite",
+      "Dependent parasite"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 129,
+    "question": "The study of evolutionary history of an organism or taxonomic group is known to be",
+    "options": [
+      "Ontogeny",
+      "Phenology",
+      "Systematic botany",
+      "Phylogeny"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 130,
+    "question": "Percentage of the number of the seeds in a sample that develop into seedlings at the end of first growing seasons is",
+    "options": [
+      "Seedling percent",
+      "Survival percent",
+      "Plant percent",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 131,
+    "question": "Transferring nursery stock to planting site as contrasted with transplanting in the nursery ins",
+    "options": [
+      "Planting out",
+      "Planting cover",
+      "Plant transfer",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 132,
+    "question": "A plant community which are found under exceptionally favorable site conditions within a region may be called as",
+    "options": [
+      "Super climax",
+      "Post climax",
+      "Disclimax",
+      "Sub climax"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 133,
+    "question": "The geographic source of origin form which a given lot of seed or plants are collected as",
+    "options": [
+      "Arboretum",
+      "Seed orchard",
+      "Seed area",
+      "Provenance"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 134,
+    "question": "one individual tree from group of trees which have entered a particular category during a specified period in a/an",
+    "options": [
+      "ingrowths",
+      "recruitments",
+      "recruit",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 135,
+    "question": "The interval between the seeding feeing and the final felling on a particular area under shelterwood system",
+    "options": [
+      "Regeneration period",
+      "Regeneration interval",
+      "Felling interval",
+      "Felling gap"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 136,
+    "question": "A community of species that has been survived by a compensatory or protective feature and has altered the general vegetation of the surrounding territory can be called as",
+    "options": [
+      "Protected",
+      "Endangered",
+      "Rare",
+      "Relict"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 137,
+    "question": "Which one of the following is artificial or manmade",
+    "options": [
+      "Resin canal",
+      "Resin duct",
+      "Resin channel",
+      "Resin pocket"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 138,
+    "question": "Which of the following rotation is related with physical rotation of Sal tree",
+    "options": [
+      "100 years",
+      "200 years",
+      "rotation to death",
+      "None of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 139,
+    "question": "Which one of the flowing rotations coincides with the age at which the MAI culminates",
+    "options": [
+      "Silvicultural rotation",
+      "Technical rotation",
+      "Financial rotation",
+      "Rotation of maximum volume production"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 140,
+    "question": "A plant that grows on wasteland, old fields, waysides etc is",
+    "options": [
+      "pioneer",
+      "invader",
+      "ruderal",
+      "initiater"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 141,
+    "question": "The delimiting height of plant in the class‘seedling’ must be with",
+    "options": [
+      "3 ft",
+      "4 ft",
+      "5 ft",
+      "1 foot"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 142,
+    "question": "Organism capable of producing decay in non-living organic material is",
+    "options": [
+      "pest",
+      "pathogen",
+      "saprogen",
+      "insect"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 143,
+    "question": "A plant adapted to a wet winter and hot dry summer is",
+    "options": [
+      "sclerophyte",
+      "tropophyte",
+      "hygrophyte",
+      "geophyte"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 144,
+    "question": "Plant lacking rigidity and special climbing organs but uses other vegetation as it’s its support is",
+    "options": [
+      "Epiphytes",
+      "climber",
+      "runner",
+      "scrambler"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 145,
+    "question": "An instrument used for marking trees or logs by scoring the outer surface is",
+    "options": [
+      "Scroll",
+      "Scratcher",
+      "Scribe",
+      "Fork"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 146,
+    "question": "Tree reserved for collection and supply of seed during regeneration felling is not a",
+    "options": [
+      "Seed bearer",
+      "Mother",
+      "Seed tree",
+      "Plus tree"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 147,
+    "question": "A plant drawing nutrition partly depending upon roots of other plant should be called as",
+    "options": [
+      "Parasite",
+      "Sub parasite",
+      "Semi parasite",
+      "Competitor"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 148,
+    "question": "Any recognizable stages in plant succession are",
+    "options": [
+      "Stumps",
+      "Sere",
+      "Pioneer",
+      "Climax"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 149,
+    "question": "A larger than usual cutting in poplar for the purpose for propagation is",
+    "options": [
+      "stumps",
+      "branch cutting",
+      "sett",
+      "propagules"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 150,
+    "question": "Which one of the following is less extensive",
+    "options": [
+      "Wind break",
+      "Snow break",
+      "Shelter belt",
+      "Protection belt"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 151,
+    "question": "The definition of shrub is often restricted to the plants of of maximum height upto",
+    "options": [
+      "20’",
+      "25’",
+      "30’",
+      "10m"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 152,
+    "question": "The study of the life history and general characteristics of forest trees and crops, with respect to environment is",
+    "options": [
+      "Forestry",
+      "Silviculture",
+      "Forest ecology",
+      "Silvics"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 153,
+    "question": "‘Site classes’ is the expression of",
+    "options": [
+      "Potential wood production quantitatively",
+      "Prevailing climate and soil of a site",
+      "Vegetation of a site",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 154,
+    "question": "A gentle slope means for the slope range of the following (in degrees)",
+    "options": [
+      "0-5",
+      "0-10",
+      "5-10",
+      "10-15"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 155,
+    "question": "The critical girth of ‘samall wood’ in most of the countries is below (cm)",
+    "options": [
+      "20",
+      "30",
+      "25",
+      "10"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 156,
+    "question": "A standing but dead tree from which most leaves and branches are fallen is",
+    "options": [
+      "Wolf tree",
+      "Whip",
+      "Ruderal",
+      "Snag"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 157,
+    "question": "A snow break is",
+    "options": [
+      "shelterbelt against snow damage",
+      "Snow breakage",
+      "Tree broken by snow",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 158,
+    "question": "A soil derived from pre-existing soils is",
+    "options": [
+      "Sedentary soil",
+      "Secondary soil",
+      "Transformed soil",
+      "Artificial soil"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 159,
+    "question": "Which of the following soil horizon is essentially a horizon of eluviation",
+    "options": [
+      "A",
+      "B",
+      "A/B",
+      "A/C"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 160,
+    "question": "A displaced vertical section of soil profile is",
+    "options": [
+      "Soil regolith",
+      "Soil sample",
+      "Soil monolith",
+      "Stratum"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 161,
+    "question": "The diameter size for silt soil particle is (mm)",
+    "options": [
+      "0.002-0.02",
+      "0.02-0.2",
+      ">0.002",
+      ">0.02"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 162,
+    "question": "In mixed forest, which type of the following is comparatively more important",
+    "options": [
+      "Secondary species",
+      "Subsidiary species",
+      "Accessories species",
+      "Auxiliary species"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 163,
+    "question": "The condition of tree with dead upper branches over live branches is",
+    "options": [
+      "snag",
+      "whip",
+      "stag-headed",
+      "etiolation"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 164,
+    "question": "A stand selected for speed collection because of its especially good quality is",
+    "options": [
+      "Plus stand",
+      "Seed stand",
+      "Seed garden",
+      "Elite stand"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 165,
+    "question": "A table showing the distribution of stems by diameter classes for each of a series of crop diameters, is",
+    "options": [
+      "Yield table",
+      "Stand table",
+      "Volume table",
+      "Tarrif table"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 166,
+    "question": "A wide, treeless pain of grassland, characteristically xerophytic is",
+    "options": [
+      "tundra",
+      "savannah",
+      "steppe",
+      "range"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 167,
+    "question": "constriction of tree trunk by metal band with the purpose of stimulating seed production is",
+    "options": [
+      "tending",
+      "striangulaiton",
+      "barking",
+      "All of the ranging"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 168,
+    "question": "The operation of seed storge by alternate layer of moist medium and sand or peat is",
+    "options": [
+      "Cold storage",
+      "Stratification",
+      "Wet storage",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 169,
+    "question": "A sapling grown in a nursery, stripped of leaves and branches, sometimes root also pruned is a",
+    "options": [
+      "Stripling",
+      "Sett",
+      "Sapling",
+      "Nursery planting"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 170,
+    "question": "The value of timber as it stands uncut in forest is",
+    "options": [
+      "Royalty",
+      "Rental",
+      "Gross volume",
+      "Stumpage"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 171,
+    "question": "In a condition in which a forest manager decide to change the coppice stands to gift forest, the silvicultural procedure would be called as",
+    "options": [
+      "Conversion",
+      "Improvement felling",
+      "Transformation",
+      "Silvicultural system"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 172,
+    "question": "A climate type which is warm in summer and has a definite winter season is",
+    "options": [
+      "Sub-tropical",
+      "Temperate",
+      "Tropical",
+      "Alpine"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 173,
+    "question": "Thinning done in a regular crop in anticipation of suppression is",
+    "options": [
+      "Craib’s thinning",
+      "Low thinning",
+      "Elite thinning",
+      "Line thinning"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 174,
+    "question": "In which of the following thinning types, the concentration is kept on retention and development of elite or alpha stem",
+    "options": [
+      "Advance thinning",
+      "Ordinary thinning",
+      "Crown thinning",
+      "Free thinning"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 175,
+    "question": "The planned interval of the period that elapses between successive thinning in same area is",
+    "options": [
+      "Thinning interval",
+      "Thinning cycle",
+      "Thinning period",
+      "Thinning intensity"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 176,
+    "question": "Thinning intensity and thinning grade differ in one the following",
+    "options": [
+      "Thinning intensity is expressed in numerical term but thinning grade is expressed in relative extend",
+      "Both are the similar in relative extend",
+      "Thinning intensity is applied to regular crop and vice versa",
+      "Thinning grade is applied to plantation crop and vice versa"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 177,
+    "question": "A tree selected for seed collection for its pronounced characteristics is",
+    "options": [
+      "Plus tree",
+      "Elite tree",
+      "Seed tree",
+      "Selected tree"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 178,
+    "question": "The tree threatening the growth of better neighbors by its bad shape or occupying more space is a",
+    "options": [
+      "Snag",
+      "Wolf tree",
+      "Whip",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 179,
+    "question": "The percentage ration of normal yield to normal growing stock is",
+    "options": [
+      "Yield percentage",
+      "Stock percentage",
+      "Utilization percentage",
+      "Volume percentage"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 180,
+    "question": "Capital value if a forest may be expressed as a",
+    "options": [
+      "Cost value",
+      "Rental value",
+      "Replacement value",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 181,
+    "question": "Vernalization is a seed treatment in which seed is treated with",
+    "options": [
+      "High temperature",
+      "Cow dung",
+      "Low temperature",
+      "Hot sand"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 182,
+    "question": "Veteran is a term used to denote",
+    "options": [
+      "Community usually migrating here and there",
+      "Sporadic species",
+      "Standard in the coppice forest system",
+      "Plant propagation techniques"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 183,
+    "question": "The potential capacity of a seed to germinate",
+    "options": [
+      "Germinative capacity",
+      "Germinative energy",
+      "Viability",
+      "Seed potential"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 184,
+    "question": "One or few pioneer tree growing in the grassland or shrublands should know to be",
+    "options": [
+      "wilding",
+      "volunteer",
+      "veteran",
+      "invade"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 185,
+    "question": "Which of the following soil water is referred to as water of imbibition",
+    "options": [
+      "capillary water",
+      "gravitational water",
+      "ground water",
+      "hygroscopic water"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 186,
+    "question": "Windfall is",
+    "options": [
+      "tree thrown by the wind",
+      "Lowered speed of wind",
+      "Traveling of wind in lowlands",
+      "Falling properties by wind"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 187,
+    "question": "A tree able to withstand strong winds is",
+    "options": [
+      "windblast",
+      "wind firms",
+      "wind break",
+      "windfall"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 188,
+    "question": "The denser wood formed during the later period of growth of each annual ring is",
+    "options": [
+      "summer wood",
+      "latewood",
+      "autumn wood",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 189,
+    "question": "To break finer roots of nursery plants without removing them from the soil is",
+    "options": [
+      "To wrench",
+      "To prune",
+      "To root cut",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 190,
+    "question": "Which part of the wood anatomy is synonymous with wood",
+    "options": [
+      "Pith",
+      "Xylem",
+      "Phloem",
+      "Cambium"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 191,
+    "question": "Which one of the following terms has the same meaning as that of yield",
+    "options": [
+      "Cut",
+      "Possibility",
+      "Allowable cut",
+      "Outturn"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 192,
+    "question": "Which of the following silviculture systems is primarily designed to afford protection against the sun",
+    "options": [
+      "Shelterwood strip system",
+      "Wagner’s bledensaumchlag",
+      "Ebergad’s wedge system",
+      "Selection system"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 193,
+    "question": "The estimated allowance for waste wood material during conservation is",
+    "options": [
+      "Cull",
+      "Abatement",
+      "Depreciation",
+      "None of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 194,
+    "question": "A hard fossil resin is",
+    "options": [
+      "Amber",
+      "Camber",
+      "Resinoids",
+      "Resinosis"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 195,
+    "question": "‘Arenaceous’ is a term used to indicate",
+    "options": [
+      "Clayed soils",
+      "Forest soils",
+      "Calcareous soils",
+      "Sandy soil"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 196,
+    "question": "The splintered stumps of badly felled trees which has broken at felling, resembling the solid black of chair is called as",
+    "options": [
+      "Officer’s chair",
+      "Barber’s chair",
+      "Forester’s chair",
+      "None of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 197,
+    "question": "Localized injury to bark and cambium caused by intense sunlight is",
+    "options": [
+      "Sun burn",
+      "Bark scratch",
+      "Bark scotch",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 198,
+    "question": "The fibrous portion of inner bark of a tree is",
+    "options": [
+      "Phloem",
+      "Mast",
+      "Fiber",
+      "Bast"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 199,
+    "question": "Plant seeds with decorative outer cover are",
+    "options": [
+      "Ornamental seeds",
+      "Bead seeds",
+      "Aestheseeds",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 200,
+    "question": "A piece of round wood about one meter in length usually cut for pulp or firewood is",
+    "options": [
+      "Batten",
+      "Pillet",
+      "Billet",
+      "Lop top"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 201,
+    "question": "Cutting made in a crop of killed or injured individuals to utilize merchantable material before it becomes worthless",
+    "options": [
+      "Economic cut",
+      "Advance cut",
+      "Beneficial cut",
+      "Salvage cut"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 202,
+    "question": "A young plant with a pruned taproot and severed stem used for planting is",
+    "options": [
+      "Stump",
+      "Stump plant",
+      "Truncheon",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 203,
+    "question": "Eremophyte is a plant characteristic of",
+    "options": [
+      "Lake",
+      "Stump plant",
+      "Snow",
+      "Desert or steppe"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 204,
+    "question": "The first stage of regeneration felling under shelterwood system is",
+    "options": [
+      "Seeding felling",
+      "Primary felling",
+      "First felling",
+      "Seedling felling"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 205,
+    "question": "Forest devil is",
+    "options": [
+      "An illegal activity",
+      "forest law breaker",
+      "An instrument",
+      "Corrupt foresters"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 206,
+    "question": "The practice of forest based on low operating and investment costs per unit area is",
+    "options": [
+      "Intensive forestry",
+      "Commercial forestry",
+      "Commercial forestry",
+      "Economic forestry"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 207,
+    "question": "A plant tumor may be known as",
+    "options": [
+      "Cull",
+      "Gall",
+      "Callus",
+      "Canker"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 208,
+    "question": "The use of different parts of grazing area or pasture in orderly sequence is",
+    "options": [
+      "Deferred grazing",
+      "Seasonal grazing",
+      "Selective grazing",
+      "Rotational grazing"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 209,
+    "question": "The growth due to activity of cambium is",
+    "options": [
+      "Primary growth",
+      "Secondary growth",
+      "Apical growth",
+      "Normal growth"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 210,
+    "question": "A hectare is equal to……..acres",
+    "options": [
+      "2.471",
+      "2.741",
+      "2.714",
+      "1.247"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 211,
+    "question": "Tropical or sub-tropical grassland containing scattered trees or shrubs is",
+    "options": [
+      "Savanah",
+      "Steppe",
+      "Steppe",
+      "Rangeland"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 212,
+    "question": "The practice of silviculture is",
+    "options": [
+      "Silvics",
+      "forestry",
+      "forest management",
+      "applied silvics"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 213,
+    "question": "which one of the following subjects has the same relation with forestry as agronomy has with agriculture",
+    "options": [
+      "silviculture",
+      "forest management",
+      "forest economics",
+      "botany"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 214,
+    "question": "The crown of the one of the following species is not affected by the situation in which they grow",
+    "options": [
+      "Sal",
+      "Asna",
+      "Palm",
+      "Bell"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 215,
+    "question": "The leaf of the one of the following species is coriaceous in nature",
+    "options": [
+      "Sal",
+      "Mango",
+      "Sissoo",
+      "Oak"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 216,
+    "question": "One of the following plant is whether deciduous or evergreen is determined by its host plant is",
+    "options": [
+      "Hymenodictyon excesum",
+      "Santalum album",
+      "Acacia arabica",
+      "Pinus patula"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 217,
+    "question": "Which one of the following is not a deciduous",
+    "options": [
+      "Adina cardifolia",
+      "Melia azedarch",
+      "Mallotus phillipinensis",
+      "Scheichera oleosa"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 218,
+    "question": "In which of the following species buttresses is formed",
+    "options": [
+      "Bombax cebia",
+      "Artocarpus fraxinifolius",
+      "Terminalia myriocarpa",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 219,
+    "question": "The roots produced from branches of Ficus bengalensis is",
+    "options": [
+      "Prop root",
+      "Silt root",
+      "Branch root",
+      "Rhizome root"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 220,
+    "question": "In the mycorrhizal combination, a state in which the fungi hyphae grow the inter cellular space of root is of the type",
+    "options": [
+      "Ectotrophic",
+      "Endotrophic",
+      "Ectendotrophic",
+      "None of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 221,
+    "question": "Lignotubers are underground swelling found on most species of",
+    "options": [
+      "Pinus",
+      "Poplar",
+      "Eucalyptus",
+      "Dipterocarpus"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 222,
+    "question": "Mycorrhizae basically is",
+    "options": [
+      "Modified roots",
+      "Combination of rhizobium and rootlets",
+      "Combine rootlet and fungal tissue and rootet",
+      "Combination of bacteria"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 223,
+    "question": "The relationship, known to be symbiosis, is observed in one of the following case",
+    "options": [
+      "Lignotubers in eucalyptus",
+      "Root noodles in certain leguminosae",
+      "Mycorrhizae in pinus",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 224,
+    "question": "Root noodle is absent form one of the following",
+    "options": [
+      "Cassia tora",
+      "Leucaena leucopephala",
+      "Erythrina",
+      "Dalbergia"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 225,
+    "question": "Which one of the following is characterized by absence of dead bark and its vigorous height growth",
+    "options": [
+      "seedling",
+      "shrub",
+      "sapling",
+      "pole"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 226,
+    "question": "which one of the following is not a variant of height growth in forest trees",
+    "options": [
+      "age",
+      "species",
+      "site",
+      "amount of leaves on it"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 227,
+    "question": "in a juvenile stage, relatively the rate of growth is slower in following species",
+    "options": [
+      "Abies pindrow",
+      "Cedrus deodara",
+      "Pinus roxburghii",
+      "Pinus wallichiana"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 228,
+    "question": "In which one of the growth period o f a tree, the height growth is maximum",
+    "options": [
+      "Juvenile stage",
+      "By the time they reach the middle stage",
+      "By maturity",
+      "From the mid age to maturity"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 229,
+    "question": "Which one of the following factors does not affect the diameter growth in trees",
+    "options": [
+      "Size of tree",
+      "Soil quality",
+      "Years of the heavy seed production",
+      "None of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 230,
+    "question": "Taper in tree is greatest in",
+    "options": [
+      "Young age",
+      "Middle age",
+      "Mature age",
+      "None of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 231,
+    "question": "Which one of the following has inversely proportional relationship with volume growth of tree",
+    "options": [
+      "Basal area",
+      "Height",
+      "Diameter",
+      "Taper"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 232,
+    "question": "The time of flowering of Acacia catechu is",
+    "options": [
+      "June-sept",
+      "Sept-Nov",
+      "Aug-Nov",
+      "Jan-Apr"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 233,
+    "question": "A tree bearing male and female flowers on the same individual is correctly called as",
+    "options": [
+      "Bisexual",
+      "Unisexual",
+      "Monoecious",
+      "Dioecious"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 234,
+    "question": "The following is polygamous",
+    "options": [
+      "Taxus",
+      "Garuga",
+      "Pinus",
+      "Deodar"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 235,
+    "question": "Bombax cebia is a/an",
+    "options": [
+      "anemophily",
+      "zoophily",
+      "hydrophily",
+      "Entomophily"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 236,
+    "question": "Bamboo has following kind of flowering",
+    "options": [
+      "Gregarious",
+      "Sporadic",
+      "Annual",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 237,
+    "question": "The plants whose seeds are enclosed in fruits, belongs to",
+    "options": [
+      "dicotyledons",
+      "angiosperms",
+      "gymnosperm",
+      "monocotyledons"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 238,
+    "question": "The unit of silviculture",
+    "options": [
+      "Felling series",
+      "Forest",
+      "Jungle",
+      "Stand"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 239,
+    "question": "A measure of the relative productivity of a site for a particular species, is",
+    "options": [
+      "Site quality",
+      "Locality class",
+      "Site class",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 240,
+    "question": "Over-wood or top canopy is a unit of",
+    "options": [
+      "Canopy class",
+      "Canopy density",
+      "canopy type",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 241,
+    "question": "‘Lower cover; is a silviculture term, synonymous with",
+    "options": [
+      "Ground cover",
+      "Recruitment",
+      "undergrowth",
+      "sapling crop"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 242,
+    "question": "Solar energy composed of following wave lengths is known as ultraviolet (in mU)",
+    "options": [
+      "shorter than 400",
+      "longer than 720",
+      "longer than 720",
+      "400-700"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 243,
+    "question": "The maximum energy of solar radiation occurs in following part of visible spectrum",
+    "options": [
+      "Blue",
+      "Red and blue",
+      "Green and blue",
+      "Yellow and green"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 244,
+    "question": "The estimated amount of reflected radiation forms total income solar radiation, also known to be albedo constitutes",
+    "options": [
+      "32% of incoming radiation",
+      "42% of incoming radiation",
+      "12% of incoming radiation",
+      "22% of the solar radiation"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 245,
+    "question": "The effect of latitude on intensity of solar radiation is",
+    "options": [
+      "Directly proportional",
+      "Inversely proportional",
+      "haphazard",
+      "indifferent"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 246,
+    "question": "out of the seven colors is the visible part of the spectrum only the spectrum only the following are effectively in photosynthesis",
+    "options": [
+      "red and yellow",
+      "blue and yellow",
+      "yellow and green",
+      "blue and red"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 247,
+    "question": "the following quality of sun light has an effect of elongation of plant cells or etiolation",
+    "options": [
+      "red",
+      "violet",
+      "blue",
+      "yellow"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 248,
+    "question": "extremely high intense light favors more",
+    "options": [
+      "shoot growth",
+      "overall tree growth",
+      "the root growth",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 249,
+    "question": "To be the photosynthetic gain more over the respiration loss, forest tree at least requires following proportion of the full sunlight (in %)",
+    "options": [
+      "10-15",
+      "5-10",
+      "1-1.5",
+      "2"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 250,
+    "question": "Following is the shade demander species",
+    "options": [
+      "Pinus wallichiana",
+      "Quercus glauca",
+      "Cupressus torulosa",
+      "Taxus baccata"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 251,
+    "question": "Which one of the following factors of locality of forest, the forester can modify most easily",
+    "options": [
+      "Soil moisture",
+      "light",
+      "humus",
+      "slope"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 252,
+    "question": "The optimum limit of soil temperature for absorption of soil moisture in plant is",
+    "options": [
+      "20-25",
+      "10-20",
+      "17-27",
+      "27-35"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 253,
+    "question": "Acacia catechu is a",
+    "options": [
+      "Frost tolerant",
+      "Frost hardy",
+      "Moderately frost hardy",
+      "Frost tender"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 254,
+    "question": "The range of lethal temperature for higher plant is (in degree)",
+    "options": [
+      "25-35",
+      "35-45",
+      "45-55",
+      "55-65"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 255,
+    "question": "Which of the following characteristics is useful for drought hardiness of a species",
+    "options": [
+      "Thick cutin",
+      "Small leaf area",
+      "Efficient conducting system",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 256,
+    "question": "Bombax cebia is",
+    "options": [
+      "Drought hardy",
+      "Moderately drought hardy",
+      "Drought sensitive",
+      "Drought indifferent"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 257,
+    "question": "A month is dry month if the rainfall for month is",
+    "options": [
+      "< 10 mm",
+      "< 20 mm",
+      "< 30 mm",
+      "< 50 mm"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 258,
+    "question": "A month is dry on which the rainfall is at least (mm)",
+    "options": [
+      "25",
+      "5",
+      "2.5",
+      "10"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 259,
+    "question": "Which of the following (forest tree) seed dispersal is primarily due to wind",
+    "options": [
+      "Holoptelia",
+      "Bombax",
+      "Toona",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 260,
+    "question": "Adjusted or modified climatic factors of locality by vegetation is",
+    "options": [
+      "bioclimate",
+      "microclimate",
+      "adjusted climate",
+      "local climate"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 261,
+    "question": "‘Exposure’ is an/a",
+    "options": [
+      "Edaphic factor",
+      "Climatic facrot",
+      "Topographic factor",
+      "None of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 262,
+    "question": "Upto 1500m altitudinal range, the temperature variation due to altitude is 10 C in every",
+    "options": [
+      "300 m",
+      "400 m",
+      "500 m",
+      "600 m"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 263,
+    "question": "It has been estimated that the tree quarters of the water vapor in the air lies below the altitude of",
+    "options": [
+      "5000 m",
+      "4000 m",
+      "3000 m",
+      "2000 m"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 264,
+    "question": "Even all of the species share almost same altitudinal range, one of them prefers the southern aspect, and the species is",
+    "options": [
+      "Cedrus deodara",
+      "Abies pindrow",
+      "Picea smithana",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 265,
+    "question": "In general, the morning temperature of the open land is at ground level, which harasses the vegetation by cold effects. However, the general height at which the minimum temperature in forest area is",
+    "options": [
+      "At 2.5 m",
+      "At 1.5 m",
+      "At 3.5 m",
+      "At 4.5 m"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 266,
+    "question": "It has been estimated that evaporation from forest cover is reduced with respect to open land by an amount of",
+    "options": [
+      "20-40%",
+      "30-50%",
+      "20-90%",
+      "50%"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 267,
+    "question": "In the Deodar altitudinal range, due to the effect of microclimate, the warmer aspects are largely occupied by",
+    "options": [
+      "Pinus roxburghii",
+      "Pinus wallichina",
+      "Pinus patula",
+      "Cupresses torulosa"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 268,
+    "question": "Which pair of the following soil forming factors are referred as active soil forming factors",
+    "options": [
+      "Climate and topography",
+      "Climate and parent rock",
+      "Climate and time",
+      "Climate and biological"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 269,
+    "question": "Physical weathering occurs primarily due to the",
+    "options": [
+      "Topographic factors",
+      "Biological factors",
+      "Climatic factor",
+      "Parent material"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 270,
+    "question": "Chir pine occurs mostly on the following type of parent material",
+    "options": [
+      "Mica schist",
+      "Quartzite",
+      "Limestone",
+      "Sandstone"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 271,
+    "question": "One of the following species characteristically appears appears on limestone rocks",
+    "options": [
+      "Chir pine",
+      "Blue pine",
+      "Sal",
+      "Cupressus"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 272,
+    "question": "A sequence of the soil with different characteristics, known as catena, is the result of influence of",
+    "options": [
+      "Parent material",
+      "Climate",
+      "Time",
+      "Topography"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 273,
+    "question": "A secondary soil derived essentially from flood plain material is",
+    "options": [
+      "Colluvial",
+      "Aeolian",
+      "Alluvial",
+      "Sedentary"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 274,
+    "question": "The following soil horizon is essentially an illuvial horizon",
+    "options": [
+      "AO",
+      "AOO",
+      "A",
+      "B"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 275,
+    "question": "A soil which contains more than 0.15% of exchangeable sodium is",
+    "options": [
+      "Alkali soil",
+      "Saline soil",
+      "Saline alkali soil",
+      "Alkaline saline soil"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 276,
+    "question": "Soil particle of size between on 0.02 m to 0.2 mm is",
+    "options": [
+      "Silt",
+      "Fine stand",
+      "Coarse sand",
+      "Gravel"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 277,
+    "question": "Which of the following soil class can also be called as heavy soil",
+    "options": [
+      "Sandy soil",
+      "Sandy loam",
+      "Loamy",
+      "Clayey"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 278,
+    "question": "Ground water, sometimes rises to certain height under the influence of capillary force is known as",
+    "options": [
+      "Capillary fringe",
+      "Ground water",
+      "Capillary water",
+      "Gravitational water"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 279,
+    "question": "Water table",
+    "options": [
+      "The upper surface of zone of saturation of soil water",
+      "The zone occupied by ground water in the soil",
+      "The average surface of zone of saturation of soil water",
+      "The lower surface of zone of saturation of soil water"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 280,
+    "question": "The maximum height of capillary fringe is found in the",
+    "options": [
+      "gravel",
+      "coarse sand",
+      "fine",
+      "clays"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 281,
+    "question": "Which of the following species is in tolerable of high-water table",
+    "options": [
+      "Sal",
+      "Deodar",
+      "Sissoo",
+      "Eucalyptus"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 282,
+    "question": "Sal grows best in the soil pH range of the following",
+    "options": [
+      "4-5",
+      "4.5-5.5",
+      "5.5-6.5",
+      "6.5-7.6"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 283,
+    "question": "Teak grows best on the following soil pH range",
+    "options": [
+      "6.5-7.6",
+      "4-5",
+      "4.5-5.5",
+      "5.5-6.5"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 284,
+    "question": "Which of the following species below has higher tolerable limit to extreme soil pH",
+    "options": [
+      "Sal",
+      "Teak",
+      "Sissoo",
+      "Neem"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 285,
+    "question": "To control the Damping off disease in plant nursery, maintenance of the following pH is necessary",
+    "options": [
+      "7 or less",
+      "6 or less",
+      "5.5 or less",
+      "4 or less"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 286,
+    "question": "It has been reported that Sal seedlings dies when the carbon-dioxide and oxygen ration became",
+    "options": [
+      "0.82",
+      "0.28",
+      "2.8",
+      "1.3"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 287,
+    "question": "Plant and animal at Various Stages of decomposition in the soil is",
+    "options": [
+      "organic matter",
+      "litter",
+      "humus",
+      "fertilizer"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 288,
+    "question": "Which of the following mineral act as the carrier of oxygen in plant",
+    "options": [
+      "nitrogen",
+      "potassium",
+      "sulphur",
+      "Iron"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 289,
+    "question": "In a high acidic and leached soil. the following mineral is found to be deficient",
+    "options": [
+      "nitrogen",
+      "phosphorous",
+      "calcium",
+      "potassium"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 290,
+    "question": "Non symbiotic fixation of soil nitrogen is due to the following organism's activity",
+    "options": [
+      "Azobactor",
+      "Nitrobactor",
+      "rhizobium",
+      "calcium"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 291,
+    "question": "In a nitrogen-cycle. waste products of animal and plant body decomposes and form",
+    "options": [
+      "ammonia",
+      "nitrates",
+      "nitrites",
+      "uric acid"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 292,
+    "question": "In more or less pure Sal forests, occurrence of pure patch of Anogeissus is due to",
+    "options": [
+      "rainfall",
+      "temperature",
+      "soil condition",
+      "topography"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 293,
+    "question": "Cuscuta reflexa is a name of",
+    "options": [
+      "forest shrub",
+      "forest tree",
+      "forest parasite",
+      "forest weed"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 294,
+    "question": "Which of the following is not a parasite",
+    "options": [
+      "Loranthus",
+      "Sandal tree",
+      "Cuscuta",
+      "Bauhinia"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 295,
+    "question": "Ficus bengalensis on a forest tree is a/an",
+    "options": [
+      "Partial parasite",
+      "Total parasite",
+      "Epiphyte",
+      "Weeds"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 296,
+    "question": "Hapalia maharanis is a",
+    "options": [
+      "Sal borer",
+      "Sissoo defoliator",
+      "Teak skeletonizer",
+      "Teak defoliator"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 297,
+    "question": "How many phytogeographic provinces crosses the territory of Nepal",
+    "options": [
+      "Six",
+      "Four",
+      "Sixteen",
+      "Fourteen"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 298,
+    "question": "Which Of the floristic province of Asia has dominated Nepal's floral component",
+    "options": [
+      "South Asiatic",
+      "Irranoturraneaon",
+      "Central Asiatic",
+      "Sino Japanese"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 299,
+    "question": "JDA Stainton (1972) has classified the forest of Nepal into following number of forest types",
+    "options": [
+      "25",
+      "35",
+      "74",
+      "21"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 300,
+    "question": "The ecological map Of Nepal ecologists including Dobremez, divided Nepal into six bioclimatic zone and sub-divided into 1 1 sub zones, have identified following number of vegetation types altogether",
+    "options": [
+      "35",
+      "185",
+      "189",
+      "12"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 301,
+    "question": "Nepal encompasses the following numbers Ofeco-regions, as described by the conservation science program WWF-US (1998)",
+    "options": [
+      "8",
+      "35",
+      "12",
+      "20"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 302,
+    "question": "Dobremetz and his colleagues totaled 198 types of vegetation for Nepal, however, the Biodiversity Profile Project synthesize them into a number of",
+    "options": [
+      "35",
+      "72",
+      "90",
+      "118"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 303,
+    "question": "Juniper thicket' and Rhododendron bushes is the feature of the life zone known",
+    "options": [
+      "nival",
+      "sub alpiåe",
+      "alpine",
+      "upper temperate"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 304,
+    "question": "The snow line altitude for the eastern and central Nepal is 5000 m however, in western Nepal it is lower by a of hundred meters for the reason",
+    "options": [
+      "western region has different climate",
+      "high altitude",
+      "higher latitude",
+      "all of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 305,
+    "question": "Which is the main feature Of Alpine Zone",
+    "options": [
+      "Low temperature",
+      "low atmospheric pressure",
+      "higher degree of solar radiation",
+      "all of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 306,
+    "question": "In Nepal the trees line varies between the altitude of",
+    "options": [
+      "3000-4000m",
+      "35OO-4500m",
+      "4000-4500m",
+      "3700-4200m"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 307,
+    "question": "Birch-Rhododendron is typical of the following life zone of Nepal",
+    "options": [
+      "Alpine",
+      "Sub alpine",
+      "upper temperate",
+      "Nival"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 308,
+    "question": "Occurrence of the Silver fir is the characteristic of",
+    "options": [
+      "lower alpine",
+      "lower sub alpine",
+      "upper sub alpine",
+      "upper alpine"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 309,
+    "question": "Larch (Larynx) forest in the Langtang National Park appear, mostly the following habitat type, replacing fir forest",
+    "options": [
+      "mesic",
+      "morainic",
+      "hydric",
+      "xeric"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 310,
+    "question": "The sub-alpine mountain Oak locally known as Khasru Oak is characteristic feature of the following region",
+    "options": [
+      "Annapurna-Dhaulagiri",
+      "Khaptad National Park (Accham and Doti)",
+      "Arun valley",
+      "Humla Jumla region"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 311,
+    "question": "A total of following proportion of vegetation types of Nepal occurs in temperate zone of Nepal",
+    "options": [
+      "20%",
+      "30%",
+      "40%",
+      "50%"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 312,
+    "question": "Abies pindrow is a",
+    "options": [
+      "west Himalayan conifer",
+      "Trans Himalayan conifer",
+      "Central Himalayan conifer",
+      "East Himalayan conifer"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 313,
+    "question": "Which one of the following Oak is reported to be completely absent from Arun Valley",
+    "options": [
+      "Quercus semecarpifolia",
+      "Quercus lamellose",
+      "Lithocarpus pachyphyla",
+      "All Of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 314,
+    "question": "The altitudinal range for the national flower of Nepal lies between",
+    "options": [
+      "1800-2400m",
+      "2000-3000m",
+      "2500-3500m",
+      "1400-3600m"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 315,
+    "question": "There is renowned pocket area of Eastern Nepal for Rhododendron diversity where a Rhododendron reserve has also been proposed to be established",
+    "options": [
+      "Tinjure-Milke-Jaljale",
+      "Hile",
+      "Babundada",
+      "Chainpur"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 316,
+    "question": "Which of the following forest type is limited to the per-humid areas of upper temperate region in eastern Nepal",
+    "options": [
+      "Maple Magnolia Sorbus Type",
+      "Mountain Oak",
+      "Rhododendron",
+      "All Of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 317,
+    "question": "The Cedrus deodara is a tree Of",
+    "options": [
+      "far Western Himal",
+      "Western Himal",
+      "mid Westerm Himal",
+      "Central Himal"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 318,
+    "question": "Himalayan cypress is found mainly on the",
+    "options": [
+      "Quartzite",
+      "Mica schist",
+      "Sandstone",
+      "Limestone"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 319,
+    "question": "Which of the following species characteristically appear by streams. rivers and ravines",
+    "options": [
+      "walnut",
+      "Alder",
+      "Maple",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 320,
+    "question": "The sub-tropical of Western Nepal is characterized by",
+    "options": [
+      "Schima-wallchi",
+      "Chasteness species",
+      "Pinus",
+      "All Of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 321,
+    "question": "Natural Chirpine forest does not have second storey climbers or epiphytes following reason",
+    "options": [
+      "Occurrence of regular fire",
+      "Chemical effects of pine needle",
+      "Site unsuitability",
+      "Uncontrolled grazing"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 322,
+    "question": "Which Of the following Castanopsis is an Eastern species",
+    "options": [
+      "Castanopsis indica",
+      "hysterics",
+      "triploids",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 323,
+    "question": "In Eastern Nepal, Cardamom cultivation is a well-established income generating activity for the CFUGs, the practice is very common under the one of the following tree under storey",
+    "options": [
+      "Alder",
+      "Schima wallichli",
+      "Castanopsis",
+      "Laurel"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 324,
+    "question": "Which of the following forest tree of Nepal has been significant in restoration ecology of Nepal",
+    "options": [
+      "Chir pine",
+      "Oak",
+      "Rhododendron",
+      "Alder"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 325,
+    "question": "Forest Of Sal with Cycas is site characteristics of the following typical Sal Forest",
+    "options": [
+      "Western Nepal",
+      "Extreme Western Nepal",
+      "Central Nepal",
+      "Extreme Eastern Nepal"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 326,
+    "question": "Which of the following forest tree never regenerates under its parent crop, and is completely replaced by second generation",
+    "options": [
+      "Sissoo",
+      "Jamun",
+      "Serna!",
+      "Chir pine"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 327,
+    "question": "Pseudo-Steppe is a term used to denote",
+    "options": [
+      "Desert plantation",
+      "Desert trees",
+      "Grasslands of Terai and Duns of Nepal",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 328,
+    "question": "Forest of Quercus floribunda is found within the altitudinal range of",
+    "options": [
+      "2100-2850m",
+      "2000-3000m",
+      "3100-3700m",
+      "3400-4200m"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 329,
+    "question": "Betula utilis forest type is found in the following broad category",
+    "options": [
+      "Upper temperate",
+      "Sub alpine",
+      "Lower temperate",
+      "Alpine"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 330,
+    "question": "Which of the following forest is species is not an eastern species",
+    "options": [
+      "Larix griffithiana",
+      "Castanopsis hystrix",
+      "Quercus lamellose",
+      "Aesculus Indica"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 331,
+    "question": "Which one Of the following tree species does not represent an Eastern phytogeographical element in Nepal",
+    "options": [
+      "Atocarpus fraxinifolius",
+      "Terminalia myriocarpa",
+      "Schima wallichi",
+      "Quercus floribunda"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 332,
+    "question": "Which of the following is characterizes an ecosystem",
+    "options": [
+      "Flow Of energy",
+      "Presence of trophic level",
+      "Presence of material cycle",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 333,
+    "question": "Organisms feeding on dead organic matters are",
+    "options": [
+      "saprophase",
+      "Saprogen",
+      "biophases",
+      "Osmophase"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 334,
+    "question": "334. The term ‘Ecosystem' was first proposed by",
+    "options": [
+      "Odum",
+      "Tansiey",
+      "Karl Mobius",
+      "Dokuehaev"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 335,
+    "question": "Macro consumers in an ecosystem means for the following",
+    "options": [
+      "Big animals",
+      "Pathogens",
+      "Animals",
+      "Decomposers"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 336,
+    "question": "\"No process involving an energy transformation will spontaneously without a degradation or loss of energy\" is the",
+    "options": [
+      "First law of thermodynamics",
+      "Second law of thermodynamics",
+      "Third law of thermodynamics",
+      "Absolute law of thermodynamics"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 337,
+    "question": "The rate at which radiant energy is stored by photosynthetic activity of producers in the form of organic substances is",
+    "options": [
+      "Gross primary productivity",
+      "Net Primary Productivity",
+      "Secondary Productivity",
+      "Primary Productivity"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 338,
+    "question": "The interlocking pattern of different food chains in a ecosystem is",
+    "options": [
+      "Trophic level",
+      "food web",
+      "Trophic structure",
+      "Ecosystem efficiency"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 339,
+    "question": "Graphical expression of trophic Structure and function Of successn•c trophic levels of an ecosystem is",
+    "options": [
+      "ecological pyramid",
+      "Tropical graph",
+      "Pyramid of biomass",
+      "Pyramid of nuber"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 340,
+    "question": "Growth of a plant is dependent on the amount of food stuff which presented to it in minimum quantity\" is a statement for the",
+    "options": [
+      "Law of minimum",
+      "Law Of tolerance",
+      "Law of plant growth",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 341,
+    "question": "The narrower degree of tolerance referring to consumption or choice of food of a plant is denoted by the term",
+    "options": [
+      "Stenoecious",
+      "euryecious",
+      "euryphasic",
+      "stenophagic"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 342,
+    "question": "There is a maximum chance of development of the following types in an area where the average annual rainfall ranges between zero to ten inches",
+    "options": [
+      "desert",
+      "Grassland",
+      "dry forest",
+      "Open woodland"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 343,
+    "question": "In a plant community, species groups that largely controls the energy flow and strongly effect the environment of the other species also, is",
+    "options": [
+      "pioneer",
+      "ecological dominants",
+      "predominants",
+      "all of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 344,
+    "question": "the persistent periodicity regulated by the biological clock is",
+    "options": [
+      "Rhythm",
+      "cyclic rhythm",
+      "diel",
+      "circadian rhythm"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 345,
+    "question": "An expression Of population density, Which is defined as the number or biomass per unit of habitat is",
+    "options": [
+      "specific dengity",
+      "ecological density",
+      "economic density",
+      "all Of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 346,
+    "question": "The movement form of propagules Ofa plant in Which one-way outward movement is occurring, is",
+    "options": [
+      "emigration",
+      "immigration",
+      "migration",
+      "dispersal"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 347,
+    "question": "The type of ecological interaction in which one of the populations get benefited while other remains unaffected is",
+    "options": [
+      "Ammensalism",
+      "Protocooperation",
+      "Parasitism",
+      "Commensalism"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 348,
+    "question": "The explanation for the Widely observed ecological separation of closely related or similar species has come to be known as",
+    "options": [
+      "Gause's Principle",
+      "Shelford's Law",
+      "Lcibeg•s law",
+      "Law of Similar Species"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 349,
+    "question": "'Allellopathy' is a term used to refer the following",
+    "options": [
+      "Chemical reaction",
+      "Chemical inhibition by animals",
+      "Chemical inhibition by plants",
+      "Chemical inhibition by both plant and animal"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 350,
+    "question": "Organisms that occupy the same orsimilar ecological niches in different geographical regions are",
+    "options": [
+      "Ecological competitor",
+      "Ecological equivalents",
+      "Ecotype",
+      "Geotypes"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 351,
+    "question": "The interaction of regional climate and regional biota withsubstrate produces, a unit known as Biomes, indicate which of the following is thc key to recognition ofa proper biome",
+    "options": [
+      "climatic climax vegetation",
+      "flora and fauna of the biome",
+      "edaphic climax vegetation",
+      "developmental Stage of vegetation"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 352,
+    "question": "The term forest succession was first used by",
+    "options": [
+      "Dawson",
+      "Thoreau",
+      "Clements",
+      "Odum"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 353,
+    "question": "The end product of an ecological process known to be succession is",
+    "options": [
+      "Tree",
+      "Forest",
+      "Climax",
+      "Pioneer"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 354,
+    "question": "The developmental stages ofasucccssion process on sandy lands can better be termed as",
+    "options": [
+      "Lithoscrc",
+      "Zerosere",
+      "Hydrosere",
+      "Psammosere"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 355,
+    "question": "The resultant succession by the factors other than plants themselves within the community is",
+    "options": [
+      "Autogenic succession",
+      "Allogenic succession",
+      "Primary succession",
+      "Secondary succession"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 356,
+    "question": "Which of the following is not an initial cause of secondary succession",
+    "options": [
+      "Clearing",
+      "Burning",
+      "Grazing",
+      "Erosion"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 357,
+    "question": "Which of the following is continuing causes of forest succession",
+    "options": [
+      "Migration",
+      "Ecesis",
+      "Reaction",
+      "All of the abovc"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 358,
+    "question": "Khair seeds are dispersed by the following agent",
+    "options": [
+      "Wind",
+      "Water",
+      "Wind and water",
+      "Wind, water and animal"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 359,
+    "question": "Bombax seeds are mainly dispersed by",
+    "options": [
+      "Wind",
+      "Water",
+      "Wind and water",
+      "Animal"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 360,
+    "question": "Alder seeds are dispersed by the following agent",
+    "options": [
+      "wind",
+      "water",
+      "wind and water",
+      "animal"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 361,
+    "question": "lie whole process where by a plant establishes itself in new area is",
+    "options": [
+      "colonization",
+      "invasion",
+      "ecesis",
+      "reaction"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 362,
+    "question": "The succession on land slips and screes is of type",
+    "options": [
+      "primary",
+      "secondary",
+      "tertiary",
+      "allogenic"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 363,
+    "question": "Which pair of the following species is a possible pioneer in a succession of Riverain of Nepal Terai",
+    "options": [
+      "Sissoo and Khair",
+      "Sachharum spontanium and Tamarix dioca",
+      "Holoptelia and Adina cordifolia",
+      "Adina cordifol$a and Terminalia species"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 364,
+    "question": "The stability of Sal forest in moister part of Nepal and India in their natural habitat is the result of",
+    "options": [
+      "autogenic factors",
+      "regressive factors",
+      "progressive factors",
+      "all of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 365,
+    "question": "Sal Forest in the tpoister part of Nepal and India is a representation of",
+    "options": [
+      "stable sub climax",
+      "stable climax",
+      "disclimax",
+      "all of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 366,
+    "question": "In forest succession terminology, the term 'formation' is exchangeable used for",
+    "options": [
+      "pioneer",
+      "edaphic climax",
+      "bio climax",
+      "climax"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 367,
+    "question": "Sal regeneration best under the canopy of the following",
+    "options": [
+      "Largerstromia parviflora",
+      "Azadiracha indica",
+      "trewia nudiflora",
+      "syzygium cumini"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 368,
+    "question": "\"Climax is a function of the sum total of all the factors of a mature ecosystem, there is no absolute climatic climax for any area\" is a brief statement of a theory given by",
+    "options": [
+      "Odum",
+      "Clements",
+      "Aubrcville",
+      "Whittaker"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 369,
+    "question": "patches of pure ‘Anogeisus latifolia ' in sal forests in an example of",
+    "options": [
+      "preclimax",
+      "postclimax",
+      "disclimax",
+      "climatic climax"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 370,
+    "question": "Chir pine forest in the hills, where Quercus incana is a climatic climax, is an example Of",
+    "options": [
+      "edaphic climax",
+      "preclimax",
+      "sub climax",
+      "all of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 371,
+    "question": "The Schima-Castenopsis Forest under community forestry with objective of fulfilling occasional and short-term demand of timber and regular demand of firewood should be better managed under",
+    "options": [
+      "selection system",
+      "coppice with standard system",
+      "the Shelterwood coppice system",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 372,
+    "question": "The Silvicultural system prescribed for the shade bearing conifers, like Abies and Tsuga is",
+    "options": [
+      "Shelterwood",
+      "Selection",
+      "Clear felling",
+      "The group selection system"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 373,
+    "question": "The silvicultural system recommended for the strong light demander pines is",
+    "options": [
+      "Shelterwood",
+      "Selection",
+      "Clear felling",
+      "The group selection"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 374,
+    "question": "What is the reason for the large-scale plantation of chir pine in Nepal",
+    "options": [
+      "For multipurpose use",
+      "liked by local people",
+      "ease of establishment",
+      "all of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 375,
+    "question": "Acacia arabica is a plant indicator of the following type of soil condition",
+    "options": [
+      "clayey soil",
+      "soil with high concentration of soluble saits",
+      "Stiff kankar clay",
+      "lime rich soil"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 376,
+    "question": "A fast-growing species are those. which yield the height increment per annum as",
+    "options": [
+      "60",
+      "50",
+      "40",
+      "30"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 377,
+    "question": "Plantation of genetically superior trees for seed harvesting, which is protected from the inferior pollination as well is",
+    "options": [
+      "seed production area",
+      "seed stand",
+      "seed orchard",
+      "seed bank"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 378,
+    "question": "The seed collection time for Sissoo is",
+    "options": [
+      "December-March",
+      "February-June",
+      "June-August",
+      "July- October"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 379,
+    "question": "The seed collection time for Teak is",
+    "options": [
+      "January-March",
+      "February-April",
+      "August-October",
+      "November-January"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 380,
+    "question": "The seed collection time for the blue pine is",
+    "options": [
+      "December-January",
+      "January- February",
+      "October-November",
+      "February-March"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 381,
+    "question": "The seed collection time for Alder is",
+    "options": [
+      "November-December",
+      "November-Margh",
+      "February-June",
+      "June-August"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 382,
+    "question": "Which of the following species is the exception of the rule that the seeds ripening very early or very late are poorly geminating and infertile",
+    "options": [
+      "Tsuga",
+      "Terminalia tomentosa",
+      "Chirpine",
+      "Blue pine"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 383,
+    "question": "Seed collection from standing trees is better recommended for the following species",
+    "options": [
+      "Sissoo",
+      "Gmelina arborea",
+      "Acer spps",
+      "Sygzium cumini"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 384,
+    "question": "The decantation method of seed extraction is used for one Of the following seeds",
+    "options": [
+      "Azadirachta indica",
+      "Dalbergia sissoo",
+      "Pinus",
+      "Tectona grandis"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 385,
+    "question": "The general coniferous seeds are applied with following method of seed storage",
+    "options": [
+      "Wet cold storage",
+      "Dry cold storage",
+      "Spreading in shade",
+      "Dry storage"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 386,
+    "question": "If you are assigned to find the adulteratibh in a seed, which of the following seed test you will apply",
+    "options": [
+      "Determination Of genuinety",
+      "Determination of Impurity",
+      "Determination of Viability",
+      "All of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 387,
+    "question": "Vital staining is a scientific method of seed test applies for the test of",
+    "options": [
+      "Genuineness",
+      "Purity",
+      "Viability",
+      "Seed weight"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 388,
+    "question": "The forest tree seed, which needs a more intensive presowing treatment, is",
+    "options": [
+      "Sissoo",
+      "Khair",
+      "Teak",
+      "Chirpine"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 389,
+    "question": "No seed extraction is required for the following species",
+    "options": [
+      "Teak",
+      "Sal",
+      "Acer",
+      "all of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 390,
+    "question": "The following has a of recalcitrant type",
+    "options": [
+      "Sal",
+      "Quercus",
+      "Castanopsis",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 391,
+    "question": "A common method of breaking seed coat dormancy in Leguminous seed is",
+    "options": [
+      "Hot water treatment",
+      "Cold water treatment",
+      "Abrading",
+      "using sand paper"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 392,
+    "question": "The following is the example from Nepal of the seed dormancy specially due to internal factor",
+    "options": [
+      "Lagerstroemia parviflora",
+      "Teak",
+      "Prunus",
+      "Acacia"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 393,
+    "question": "The inoculation of Rhizobium as pre-treatment of seed may be required mostly by the following species",
+    "options": [
+      "Laucaena leucocqhala",
+      "Choerospondias axillaries",
+      "Pinus wallichiana",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 394,
+    "question": "While considering the site selection for nursery, the suitable soil should be for the purpose is",
+    "options": [
+      "Well drained loamy sand",
+      "well drained sandy loam",
+      "well drained loam",
+      "clayey loam"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 395,
+    "question": "In general way, what should be the proportion range Of the nursery area with respect to plantation area (in Percentage?)",
+    "options": [
+      "2-2.5",
+      "0.25-2.5",
+      "1-2",
+      "5"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 396,
+    "question": "Sunken nursery beds are used in general for the following site conditions",
+    "options": [
+      "Dry area",
+      "Arid area",
+      "Low rainfall area",
+      "All Of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 397,
+    "question": "Marking the position of plant in a plantation area is known as",
+    "options": [
+      "to Stake",
+      "to point out",
+      "to space",
+      "to stake out"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 398,
+    "question": "For stump making for stump plantation a plant with collar diameter between the following range is selected (cm)",
+    "options": [
+      "1-2",
+      "1.5-2.5",
+      "2-3",
+      "1.25-2.5"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 399,
+    "question": "Which is tbe number of plants required for 10 ha of plantation in which plants are 2m apart in rows, which ar3 4m apart",
+    "options": [
+      "1250",
+      "12500",
+      "14000",
+      "16000"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 400,
+    "question": "Which is the number of plants required for IO ha in a triangular pattern plantation and plants are 2.5 m apart",
+    "options": [
+      "18,840",
+      "14,880",
+      "18,480",
+      "16,000"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 401,
+    "question": "If number of plants per ha for plantation is 1250, and plant to plant spacing as 4m, what will be the spacing of row",
+    "options": [
+      "4m",
+      "2.5m",
+      "2m",
+      "1m"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 402,
+    "question": "The second weeding in a plantation established from sowing better should be started at",
+    "options": [
+      "time of germination",
+      "month after germination",
+      "year after germination",
+      "after six months"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 403,
+    "question": "Denuded hill slopes of temperate region should better be planted with following species",
+    "options": [
+      "Chir pine",
+      "Oak",
+      "Blue pine",
+      "all of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 404,
+    "question": "The suitable species for plantation in grassland should be",
+    "options": [
+      "fast growing",
+      "frost hardy",
+      "fire resistant",
+      "all of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 405,
+    "question": "For the afforestation of dry areas Without irrigation, the following is the suitable species",
+    "options": [
+      "Acacia arabica",
+      "Ailanthus excelsa",
+      "Acacia catechu",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 406,
+    "question": "Taking 20% reduction in wind velocity as the basis Of usefulrrss of a shelterbelt, what should be its extcnsion range with reqtect to it's height",
+    "options": [
+      "5-10 times",
+      "10-15 times",
+      "15- 20 times",
+      "20-25 times"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 407,
+    "question": "Which of the following plantings is best suited for roadside plantation",
+    "options": [
+      "nursery grown stumps",
+      "nursery grown tall ball plants",
+      "branch cuttings",
+      "polybag plants"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 408,
+    "question": "Which of the following species has a maximurn number of seeds in a kilogram of weight",
+    "options": [
+      "Euycalptus",
+      "Grevellia",
+      "Alder",
+      "Gogan"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 409,
+    "question": "Which Of thc following species has a minimum number Of the seeds in a kilogram",
+    "options": [
+      "Okhar",
+      "Prunus",
+      "Badhar",
+      "Katus"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 410,
+    "question": "Artocarpus Iakoochahas following number ofseeds in a kg of weight",
+    "options": [
+      "1000-2000",
+      "2000-3000",
+      "3000-4000",
+      "4000- 5000"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 411,
+    "question": "Chir pine seeds has the viability of a period of",
+    "options": [
+      "4 months",
+      "2 Years",
+      "3 years",
+      "4 years"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 412,
+    "question": "The germination percentage of Dalbergia sissoo seeds at a normal range between",
+    "options": [
+      "25-50%",
+      "30-60%",
+      "60-80%",
+      "50-70%"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 413,
+    "question": "The length Of the root shoot cutting for the Sissoo is usually maintained as",
+    "options": [
+      "10-15 cm",
+      "15-20 cm",
+      "20-25 cm",
+      "25-30 cm"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 414,
+    "question": "For what reason Cuttings are seeds for the plantation or propagation",
+    "options": [
+      "some species are difficult to be raiséd from seeds",
+      "seeds of some species are not readily available",
+      "cuttings are identical of baren trees",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 415,
+    "question": "The pH Of the potting mixture for the polybag plants should be in the range Of",
+    "options": [
+      "6-7",
+      "4.5-6",
+      "7-8",
+      "Neutral"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 416,
+    "question": "Damping off disease in nursery is caused by",
+    "options": [
+      "Fusariuin",
+      "Rhizoctonia",
+      "Pythium",
+      "All Of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 417,
+    "question": "In a rectangular plantation pattem of 2m*5m, the numbers of plants required per ha will be",
+    "options": [
+      "1250",
+      "1000",
+      "834",
+      "667"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 418,
+    "question": "Azadirachta indica is better suitable for plantation on the following sitc condition",
+    "options": [
+      "saline soils",
+      "swampy soils",
+      "sandy soils",
+      "all of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 419,
+    "question": "Normally. pruning is up to a height of",
+    "options": [
+      "2/3rd of the total height",
+      "1/3rd of the total height",
+      "3/4th of the total height",
+      "whole tree height"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 420,
+    "question": "Standard height for pollarding is",
+    "options": [
+      "1.5-2m",
+      "2-2.5m",
+      "1-1.2m",
+      "2.5m"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 421,
+    "question": "Difference between thinning (felling) and regeneration felling is",
+    "options": [
+      "Thinning does not create a permanent gap but regeneration felling does.",
+      "Thinning is not oriented to promoting regeneration but the regeneration felling is.",
+      "Heaviest thinning even dees not meet the intensity of felling in lightest regeneration felling",
+      "All of the above."
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 422,
+    "question": "Thinning do",
+    "options": [
+      "increase the total volume of a given stand",
+      "decreases the total volume of a given stand",
+      "distribute the increment on retained individuals",
+      "all above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 423,
+    "question": "Tree with spread of free crown about equal to but less than threequarters that of average spacing before thinning is",
+    "options": [
+      "spaced",
+      "co spaced",
+      "sub",
+      "de spaced"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 424,
+    "question": "Which of the following is used for the irregular forest crop",
+    "options": [
+      "Mechanical",
+      "co spaced",
+      "Crown",
+      "Selection"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 423,
+    "question": "Some sort of rule of thumb is the major basis for the following king of thinning",
+    "options": [
+      "Mechanical",
+      "Ordinary",
+      "Crown",
+      "Advance"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 426,
+    "question": "Thinning in which felling starts form the lower most canopy or crown classes progresses gradually to higher canopy is",
+    "options": [
+      "Ordinary thinning",
+      "Low thinning",
+      "German thinning",
+      "all of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 427,
+    "question": "A sisoo forest which are infested with climbers and where there is danger of crown fire, but no danger of soil erosion, needs",
+    "options": [
+      "German thinning",
+      "Crown thinning",
+      "Mechanical thinning",
+      "Free thinning"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 428,
+    "question": "In moderately shade tolerant species such as Deodar plantation and where there is demand of larger timber, the thinning suitable for the purpose is",
+    "options": [
+      "German",
+      "French",
+      "Ordinary",
+      "Mechanical"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 429,
+    "question": "The whole set of thinning carried out in a crop is a",
+    "options": [
+      "Thinning cycle",
+      "Thinning intensity",
+      "thinning frequency",
+      "Thinning regime"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 430,
+    "question": "The removal of less valuable trees from uneven aged mixed stand in favor of more valuable individual is",
+    "options": [
+      "selection thinning",
+      "crown thinning",
+      "improvement felling",
+      "all of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 431,
+    "question": "431. What is the first thinning age for a Sissoo forest with a rotation of 30 years and managed for the objective of timber along with the intermediate yields of fuelwood and posts",
+    "options": [
+      "10-12 yrs",
+      "8-10 yrs",
+      "3-7 yrs",
+      "5-7 yrs"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 432,
+    "question": "Dying back phenomenon is not observed in the following forest species",
+    "options": [
+      "Simal",
+      "saj",
+      "Sal",
+      "Jamun"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 433,
+    "question": "The term seedling establishment period pertains to",
+    "options": [
+      "natural regeneration",
+      "artificial regeneratim",
+      "nusery and plantation management",
+      "all of above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 434,
+    "question": "Which of the following regenerates in areas grazing is common and fire occurs regularly",
+    "options": [
+      "Khair",
+      "pine",
+      "Katus-Chilaune",
+      "Deodar"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 435,
+    "question": "In a clear felling system. if the intention is to achieve regeneration from a nearby side forest seed. the better silvicultural system would be",
+    "options": [
+      "Group clear felling",
+      "Block clear felling",
+      "Strip clear felling",
+      "all of the"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 436,
+    "question": "Which of the silvicultural system when to follow the nature",
+    "options": [
+      "Clear felling",
+      "Shelterwood uniform system",
+      "Shelterwood group system",
+      "Selection"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 437,
+    "question": "The time that elapses between successive remain felling of the same arca is felling it is primarily with",
+    "options": [
+      "clear felling System",
+      "selection system",
+      "Coppicc system",
+      "Shelterwood system"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 438,
+    "question": "Adina cordifolia is a",
+    "options": [
+      "Strong coppicer",
+      "fair coppicer",
+      "bad coppicer",
+      "not a coppicer"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 439,
+    "question": "The best season for the coppicing is",
+    "options": [
+      "spring",
+      "winter",
+      "autumn",
+      "rainy"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 440,
+    "question": "In a coppice with standard system. the standards occupy",
+    "options": [
+      "1/4th area of canopy",
+      "1/4th to 1/2 area of canopy",
+      "1/3 to 1/2 arca of canopy",
+      "1/2 the area of canopy"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 441,
+    "question": "A tree DBH size lying between the range of 4 cm to10 cm is classified as",
+    "options": [
+      "Seedling",
+      "Sapling",
+      "pole",
+      "Tree"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 442,
+    "question": "The cutting of damaged or defective trees for there economic value in anticipation is",
+    "options": [
+      "final cutting",
+      "sanitation cutting",
+      "salvage cutting",
+      "cutting to death"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 443,
+    "question": "The origin and nature of the standards under coppice with standard silvicultural system may be of the following type",
+    "options": [
+      "seedling origin and same species as coppice",
+      "Coppice origin and same species .as coppice",
+      "seedling or coppice origin and or different species than coppice",
+      "coppice origin but same or different species"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 444,
+    "question": "In a mixed forest managed under CWS silvicultural system, the preference for the standard is",
+    "options": [
+      "light demanding species",
+      "non coppicing species",
+      "all of the above",
+      "seedling origin"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 445,
+    "question": "The most suitable silvicultural system for unstable hilly terrain of Nepal is",
+    "options": [
+      "Selection",
+      "CWS",
+      "Simple coppice",
+      "Coppice with reserve"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 446,
+    "question": "The number of weeding required in the first year of plantation is",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 447,
+    "question": "The technically appropriate time period for the cleaning operation in sapling forest crop is",
+    "options": [
+      "During monsoon",
+      "Before onset of monsoon",
+      "After monsoon",
+      "winter"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 448,
+    "question": "The technically appropriate time period for the pruning operation in forest crop",
+    "options": [
+      "monsoon",
+      "spring",
+      "rain",
+      "winter"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 449,
+    "question": "The mostly pruned tree Of Nepal is",
+    "options": [
+      "Blue pine",
+      "Teak",
+      "sal",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 450,
+    "question": "The tentative range of residual basal area (Square meter) per ha after thinning for middle aged stands of tolerant evergreen forest is",
+    "options": [
+      "30-53",
+      "18-30",
+      "16-37",
+      "12-18"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 451,
+    "question": "In the regeneration management of natural forest area, the adequate number of seed bearers is retained. They should be of",
+    "options": [
+      "mature age",
+      "middle age",
+      "young age",
+      "any age but genetically superior"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 452,
+    "question": "The logic behind selecting the standards of seedlings origin in a CWS silvicultural system is",
+    "options": [
+      "life span of stool coppice is not predictable easily",
+      "standards of seedlings origin are more resistant to adversities",
+      "standards of coppice origin are susceptible to disease",
+      "all of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 453,
+    "question": "A hill Sal Forest of pole managed for the objective of timber having stand condition but poor regeneration, need the following silvicultural operation",
+    "options": [
+      "gradual opening of canopy",
+      "promotion of coppice",
+      "free thinning",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 454,
+    "question": "A hill Sal stand of gampling with good site condition regeneration primarily managed for fuelwood should adopt",
+    "options": [
+      "simple coppice system",
+      "coppice with standards system",
+      "Shelterwood system",
+      "timber stand improvement"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 455,
+    "question": "A shrub stand of Schima and Castanopsis managed for the supply of timber, pole, fuelwood, fodder should better adopt",
+    "options": [
+      "Coppice with standard",
+      "Clear felling in strip",
+      "timber stand improvement",
+      "thinning"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 456,
+    "question": "A Chirpine forest of tree majority with poor stand condition and r«neration and managed solely for timber should better adopt the following",
+    "options": [
+      "Enhancement of natural",
+      "Removal Of coppicing trees regeneration",
+      "Enrichment plantation",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 457,
+    "question": "Which Of the following trees species is not a strong light",
+    "options": [
+      "Khair",
+      "Chir pine",
+      "Kadam",
+      "Simal"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 458,
+    "question": "Which ofthe following tree species isa renowned frost tender species",
+    "options": [
+      "Simal",
+      "Badhar",
+      "Abies pindrow",
+      "Castanopsis hystrix"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 459,
+    "question": "In respect to locality effect on it, the Sherea robusta is",
+    "options": [
+      "drought sensitive",
+      "moderately frost turdy",
+      "fire resistant",
+      "all of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 460,
+    "question": "Which of the following species also serve the indicator of good site for Sal Forest",
+    "options": [
+      "Vitex negunde",
+      "Eupatorium",
+      "Clerodendron",
+      "All or the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 461,
+    "question": "Schleichera oleasa is a common associate of the following type of forest",
+    "options": [
+      "Schima.Castenopsis",
+      "Sal forest",
+      "Oak forest",
+      "mixed broadleaved forest"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 462,
+    "question": "With respect to light requirement, the Pterocarpus marsupium is of the category a",
+    "options": [
+      "strong light demander",
+      "light demander",
+      "moderate light demander",
+      "shade bearer"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 463,
+    "question": "The number of the seeds in a kg of Rosewood seed is",
+    "options": [
+      "27500",
+      "10000",
+      "16800",
+      "42500"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 464,
+    "question": "With respect to following locality factors in natural condition the Acacia catechu is",
+    "options": [
+      "frost hardy",
+      "drought resistant",
+      "fire resistant",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 465,
+    "question": "The silvicultural system suitable for Acacia catechu is",
+    "options": [
+      "Selection",
+      "Clear felling",
+      "Shelterwood",
+      "Coppice"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 466,
+    "question": "Which one of the following is thé best suited for planted of a poor site with minimal receiving rainfall below the 800m altitude of Nepal is",
+    "options": [
+      "Chir pine",
+      "Simal",
+      "Maharukh",
+      "Kadam"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 467,
+    "question": "Which one of the following is the evergreen species",
+    "options": [
+      "Mallotus phillipinensis",
+      "Castanopsis hystrix",
+      "Michelia champaca",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 468,
+    "question": "Melia azederach is an indigenous species for the following country/region",
+    "options": [
+      "Nepal",
+      "India",
+      "Burma",
+      "Iran"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 469,
+    "question": "Which of the tree below has its seeds of recalcitrant type",
+    "options": [
+      "Shorea robusta",
+      "Aesculus indica",
+      "Quercus semecarpifolia",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 470,
+    "question": "Which of the following tree species has not a seed of recalcitrant type",
+    "options": [
+      "Syzygium cumini",
+      "Castanopsis indica",
+      "Terminalia belerica",
+      "Aesculus indica"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 471,
+    "question": "Which of the following species can serve better as a good nurse for Sal regeneration in frosty areas",
+    "options": [
+      "Terminalia tomentosa",
+      "Bombax cebia",
+      "Adina cordifolia",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 472,
+    "question": "Frankia, an Actinomycetes, is a rood nodule forming associate for the atmospheric fixation of nitrogen. It forms nodule in the root of the following species",
+    "options": [
+      "Sissoo",
+      "Ipil Ipil",
+      "Alder",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 473,
+    "question": "The Nepali local name for Buddleja asiatica is",
+    "options": [
+      "Gayo",
+      "Bhimseripati",
+      "Kusum",
+      "Hallore"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 474,
+    "question": "Which of the following is supposed to be an excellent fire-resistant species",
+    "options": [
+      "Chir pine",
+      "sal",
+      "Khair",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 475,
+    "question": "Silvicultural characteristics among most Oaks of Nepal is",
+    "options": [
+      "they are sensitive",
+      "they are frost hardy",
+      "They coppice well",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 476,
+    "question": "The coniferous species are known for its non-coppicing ability. However, one of the following is reported to be a coppicer, though not the best coppicer is",
+    "options": [
+      "Cupressu torulosa",
+      "Juniperus indica",
+      "Cedrus deodara",
+      "Abies spectabilies"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 477,
+    "question": "The tree species which is favored by the over grazing and the fire in its spread is",
+    "options": [
+      "Deodar",
+      "Taxus",
+      "Rhododendron",
+      "Hemlock"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 478,
+    "question": "The altitudinal ranger for the Hemlock (Tsuga demosa) is",
+    "options": [
+      "3000-4000m",
+      "3500-4500m",
+      "2100-3600m",
+      "2800-4500m"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 479,
+    "question": "Which Of the following is native to",
+    "options": [
+      "Grevelia robusta",
+      "Cinnamomum camphora",
+      "Cryptomeria japonica",
+      "None"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 480,
+    "question": "One of the best species for plantation for the water logged arca is",
+    "options": [
+      "Eucalyptus",
+      "Sissoo",
+      "Teak",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 481,
+    "question": "An exotic species suited to plant in a poor and acidic soils of altitudinal range between 1500m and 2500m in Nepal is",
+    "options": [
+      "Populus deltoids",
+      "Populus ciliate",
+      "Pinus patula",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 482,
+    "question": "From the effect of locality on it, which one of the following is true in regards of Eucalyptus camaldunensis",
+    "options": [
+      "light demander",
+      "sensitive to grass competition",
+      "tolerant to winter drought",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 483,
+    "question": "Which is the fast-growing species introduced in Nepal suitable for plantation on very arid as well as a very calcareous soils of Nepal",
+    "options": [
+      "Eucalyptus",
+      "Teak",
+      "Prospios julilfora",
+      "All or the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 484,
+    "question": "Which is the main reason why teak is not planted in plantation on sloping erodible sites of Nepal",
+    "options": [
+      "Unsuitability of site",
+      "It suppresses all under growth",
+      "sensitive species",
+      "more exacting nature"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 485,
+    "question": "Which of the following species is a deciduous",
+    "options": [
+      "Acer campbelli",
+      "Acer oblongum",
+      "Bauhinia purpurea",
+      "Brassaiopsis hainla"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 486,
+    "question": "An attempt to determine the crossibility potential and pattems among the forest trees of same genus is the subject matter of",
+    "options": [
+      "Forest tree breeding",
+      "Forest Genetics",
+      "Forest tree improvement",
+      "Tumber stands improvement"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 487,
+    "question": "A science, which deals with the control and parentage of forest trees along with forest management activities, is",
+    "options": [
+      "Forest Genetics",
+      "Forest tree breeding",
+      "Forest tree improvement",
+      "All of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 488,
+    "question": "For which of the following purpose. the tree improvement is used",
+    "options": [
+      "For improvement of yield and quality",
+      "Satisfactory growth of marginal lands",
+      "development of strains which are suitable for specialize use",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 489,
+    "question": "Groups of the population that genetically interbred with one another is",
+    "options": [
+      "races",
+      "family",
+      "siblings",
+      "progeny"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 490,
+    "question": "An area where superior genotypes and p)ienotypes is established and managed for seed is",
+    "options": [
+      "seed orchards",
+      "seed stands",
+      "seed collection areas",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 491,
+    "question": "The first step of forest tree improvement program should be",
+    "options": [
+      "determination of site factors",
+      "determination of population density",
+      "determination of variation",
+      "determination of parentage"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 492,
+    "question": "What are the factors of variations among trees",
+    "options": [
+      "Environment",
+      "Genotype",
+      "Interaction of Genotype and Environment",
+      "All Of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 493,
+    "question": "When pollen from the same tree pollinates flowers on itself, it is a process of",
+    "options": [
+      "out crossing",
+      "In crossing",
+      "Selfing",
+      "Autogamy"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 494,
+    "question": "The variation type of the two trees growing side by side of same age but different in form, quality, and resistance is",
+    "options": [
+      "site within the province",
+      "Stand within the sites",
+      "trees within the stand",
+      "within trees"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 495,
+    "question": "Which force of the following play a vital to shape genetic variation",
+    "options": [
+      "mutation",
+      "gene glow",
+      "selection",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 496,
+    "question": "The force that broadens the gene base of a tree is",
+    "options": [
+      "genetic drift",
+      "selection",
+      "gene now",
+      "phenotype"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 497,
+    "question": "The variation caused by human intervention in forest trees, under which the best members are removed regularly and repeatedly is called",
+    "options": [
+      "Eugenic selection",
+      "Hygienic selection",
+      "Dysgenic selection",
+      "None of the above"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 498,
+    "question": "A provenance, which produce a decent roast crop with 90% probability than outstanding crop with 50% probability, is",
+    "options": [
+      "flexible provenance",
+      "available provenance",
+      "efficient provenance",
+      "reliable provenance"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 499,
+    "question": "A gradient in measurable characteristics of a tree which follows an environmental gradient. Is",
+    "options": [
+      "Ecotype",
+      "Cline",
+      "race",
+      "land race"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 500,
+    "question": "Which of the following could be the easiest and the safest way of planting exotics",
+    "options": [
+      "using race",
+      "using genotype",
+      "using cline",
+      "using land race"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 501,
+    "question": "A selection method, which includes choosing individuals solely. based on their phenotypes is",
+    "options": [
+      "phenotypic selection",
+      "Individual selection",
+      "Family selection",
+      "group selection"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 502,
+    "question": "The only selection method in tree improvement, which canbe applied, for stands of unknown, percentage is",
+    "options": [
+      "mass selection",
+      "family selection",
+      "sib selection",
+      "None"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 503,
+    "question": "Selection method in tree improvement in which breeding for one trait is done first and then by by one for another trait, is",
+    "options": [
+      "mass selection",
+      "progeny testing",
+      "tandem selection",
+      "family selection"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 504,
+    "question": "A tree, thought, yet has not been tested for its genetic-worth, however chances seem positive, md has been recommended for production or breeding orchard, is a",
+    "options": [
+      "select tree",
+      "plus tree",
+      "superior tree",
+      "All of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 505,
+    "question": "Selected trees proved to be genetically superior by the method of progeny testing is",
+    "options": [
+      "alpha tree",
+      "elite tree",
+      "plus tree",
+      "candidate tree"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 506,
+    "question": "Which of the following fulfill the long-term needs of seeds for plantation",
+    "options": [
+      "seed stands",
+      "seed production arca",
+      "seed orchard",
+      "seed bank"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": 507,
+    "question": "The first-generation seed orchard. which is established from thc best genotype from a number of orchards of similar geographical background is erroneously referred to as",
+    "options": [
+      "1.5 generation orchard",
+      "clonal orchard",
+      "combined orchard",
+      "superior orchard"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 508,
+    "question": "The seed orchards those ate primarily not oriented to produce massive quantities of seeds for plantation but are designed and established for preservation and testing of genotype, are",
+    "options": [
+      "research seed orchards",
+      "breeding orchards",
+      "clone banks",
+      "all of the above"
+    ],
+    "answer": "d"
+  },
+  {
+    "id": 509,
+    "question": "The law dealing with certification of seeds in Nepal is",
+    "options": [
+      "Plant protection Act",
+      "Forest Act",
+      "Forest Regulation",
+      "NTFP Act"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 510,
+    "question": "The good stock of seed tree in a seed stand is (trees/ha)",
+    "options": [
+      "500",
+      "100-200",
+      "200-300",
+      "400-500"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 511,
+    "question": "For which of the species in Nepal, the breeding seed orchard has been established",
+    "options": [
+      "Choerospondias axillaries",
+      "Acacia Catechu",
+      "Bombax ceiba",
+      "All of the above"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 512,
+    "question": "High PH of soil causes deficiency Of",
+    "options": [
+      "Iron",
+      "calcium",
+      "Potassium",
+      "Sulphur"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 513,
+    "question": "The deep buried seeds are not germinated or poorly germinated due to limited supply of",
+    "options": [
+      "oxygen",
+      "nitrogen",
+      "moisture",
+      "light"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 514,
+    "question": "In a condition, where fuelwood demand is high in locals, the best silvicultural system to be adopted is",
+    "options": [
+      "selection",
+      "clear felling",
+      "Shelterwood",
+      "all of the above"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": 515,
+    "question": "The winter plantation is carried out in",
+    "options": [
+      "high altitude",
+      "eastern Nepal",
+      "Siwalik zone",
+      "Low altitude"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": 516,
+    "question": "The number of species for which the TISC of DOF has developed seed stands, is about",
+    "options": [
+      "27",
+      "10",
+      "16",
+      "21"
+    ],
+    "answer": "a"
+  }
+]
